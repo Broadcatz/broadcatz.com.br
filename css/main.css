@@ -1128,3 +1128,65 @@ textarea.cf-ctl {
   outline-color: #000;
   outline-offset: -5px;
 }
+
+/* ── CONTATO: canais diretos ─────────────────── */
+.contato-direto {
+  max-width: 760px;
+  margin: 40px auto 0;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+}
+
+.contato-direto-title {
+  font-size: 0.95rem;
+  font-weight: 400;
+  color: var(--text-muted, rgba(255, 255, 255, 0.58));
+  margin-bottom: 8px;
+}
+
+.contato-direto-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.contato-direto-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 44px;
+  color: var(--text);
+  text-decoration: none;
+  font-size: 1rem;
+  overflow-wrap: anywhere;
+}
+
+.contato-direto-link svg {
+  color: var(--cyan);
+  flex-shrink: 0;
+}
+
+.contato-direto-link span {
+  text-decoration: underline;
+  text-decoration-color: var(--cyan-line-strong);
+  text-underline-offset: 4px;
+}
+
+.contato-direto-link:is(:hover, :focus-visible) span {
+  text-decoration-color: var(--cyan);
+}
+
+.contato-direto-link:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: 3px;
+}
+
+@media (min-width: 721px) {
+  .contato-direto-list {
+    flex-direction: row;
+    flex-wrap: wrap;
+    column-gap: 32px;
+  }
+}
