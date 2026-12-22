@@ -1,8 +1,7 @@
 @font-face {
-  font-family: "Exo 2";
-  src: url("../fontes/Exo2.woff2") format("woff2"),
-    url("../fontes/Exo2.ttf") format("truetype");
-  font-weight: 100 900;
+  font-family: "Square";
+  src: url("../fontes/square.ttf") format("truetype");
+  font-weight: normal;
   font-display: swap;
 }
 
@@ -12,7 +11,7 @@
   --pink-deep: #ff2f6e;
   --cyan: #2dd4ff;
   --blue: #2cb0e2;
-  --header-font: "Exo 2", "Helvetica Neue", Arial, sans-serif;
+  --header-font: "Square", "Helvetica Neue", Arial, sans-serif;
   --body-font: "Helvetica Neue", Arial, sans-serif;
 }
 
@@ -64,8 +63,6 @@ body {
   font-size: 1em;
   letter-spacing: 0.1em;
   border-right: 1px solid rgba(170, 180, 200, 0.10);
-  font-weight: 600;
-  text-transform: uppercase;
 }
 
 .nav-item:last-child {
@@ -117,11 +114,10 @@ body {
   position: relative;
   font-family: var(--header-font);
   font-size: 2.4rem;
-  font-weight: 600;
+  font-weight: normal;
   letter-spacing: 0.04em;
   color: #fff;
   margin-bottom: 28px;
-  text-transform: uppercase;
 }
 
 /* cyan accent bar — left screen edge, vertically aligned with section title */
@@ -301,8 +297,6 @@ body {
   text-decoration: none;
   clip-path: polygon(0 0, 100% 0, 100% calc(100% - var(--cut)), calc(100% - var(--cut)) 100%, 0 100%);
   transition: background-color .2s ease, color .2s ease;
-  font-weight: 600;
-  text-transform: uppercase;
 }
 
 .cta svg {
@@ -555,7 +549,6 @@ body {
 
   .cta {
     min-width: 0;
-    letter-spacing: 0.04em;
     padding-block: 8px;
     line-height: 1.2;
     white-space: normal;
@@ -655,12 +648,11 @@ body {
 
 .team-card-name {
   font-family: var(--header-font);
-  font-size: 1rem;
-  letter-spacing: 0.03em;
+  font-size: 1.1rem;
+  letter-spacing: 0.05em;
   color: #fff;
-  font-weight: 600;
+  font-weight: normal;
   line-height: 1.2;
-  text-transform: uppercase;
 }
 
 .team-card-bio {
@@ -774,7 +766,7 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: baseline;
-  font: 600 0.85rem/1.2 var(--header-font);
+  font: 400 0.85rem/1.2 var(--header-font);
   letter-spacing: 0.1em;
   color: var(--cyan);
   text-transform: uppercase;
@@ -857,7 +849,7 @@ textarea.cf-ctl {
 }
 
 .cf-lbl {
-  font: 600 0.85rem/1.2 var(--header-font);
+  font: 400 0.85rem/1.2 var(--header-font);
   letter-spacing: 0.1em;
   color: var(--cyan);
   text-transform: uppercase;
@@ -885,7 +877,7 @@ textarea.cf-ctl {
 
 .cf-alert strong {
   display: block;
-  font: 600 0.8rem/1.3 var(--header-font);
+  font: 400 0.8rem/1.3 var(--header-font);
   letter-spacing: 0.1em;
   text-transform: uppercase;
   margin-bottom: 2px;
@@ -908,7 +900,7 @@ textarea.cf-ctl {
   border: 1px solid rgba(45, 212, 255, 0.48);
   border-radius: 0;
   color: var(--cyan);
-  font: 600 1rem/1.2 var(--header-font);
+  font: 400 1rem/1.2 var(--header-font);
   letter-spacing: 0.1em;
   text-transform: uppercase;
   cursor: pointer;
@@ -972,7 +964,7 @@ textarea.cf-ctl {
 
 .cf-done h3 {
   position: relative;
-  font: 600 1.5rem/1.2 var(--header-font);
+  font: 400 1.5rem/1.2 var(--header-font);
   letter-spacing: 0.04em;
   text-transform: uppercase;
   margin-bottom: 20px;
@@ -1007,7 +999,7 @@ textarea.cf-ctl {
 }
 
 .cf-done dt {
-  font: 600 0.75rem/1.6 var(--header-font);
+  font: 400 0.75rem/1.6 var(--header-font);
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--cf-text-muted);
